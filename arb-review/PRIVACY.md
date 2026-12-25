@@ -1,6 +1,6 @@
 # Privacy notice
 
-**ARB Review 0.23.1 · Free edition for JetBrains IDEs**
+**ARB Review 0.23.1 and 0.24.0 · Free edition for JetBrains IDEs**
 
 Nirkai Tools provides this notice for plugin ID `tools.nirkai.arb.review`. It covers the JetBrains plugin. Separate products, including the VS Code extension and purchases through Gumroad, have their own terms.
 

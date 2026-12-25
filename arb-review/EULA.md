@@ -2,8 +2,8 @@
 ## End User License Agreement
 
 **Licensor** — The individual developer identified as the vendor of this Plugin on JetBrains Marketplace, operating under the name **Nirkai Tools**. See [Support](SUPPORT.md) for contact options.  
-**Plugin** — ARB Review, ID `tools.nirkai.arb.review`, version 0.23.1.  
-**When these terms apply** — When you accept this agreement for version 0.23.1.
+**Plugin** — ARB Review, ID `tools.nirkai.arb.review`, versions 0.23.1 and 0.24.0.  
+**When these terms apply** — When you accept this agreement for versions 0.23.1 and 0.24.0.
 
 ### 1. Parties and acceptance
 This agreement is between you (or the organization you are authorized to represent) and the Licensor. The Licensor grants the license. JetBrains is not a party to this agreement and has no obligation to support this Plugin. By installing or using this version after being presented with these terms, you accept them. If you disagree, do not install or use the Plugin.

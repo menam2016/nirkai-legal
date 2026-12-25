@@ -1,10 +1,10 @@
 # ARB Review support
 
-**JetBrains free edition · 0.23.1**
+**JetBrains free edition · 0.23.1 and 0.24.0**
 
 ## Run your first scan
 
-1. Check your IDE build in **Help → About**. This version declares compatibility with platform builds 243 through 252.*. Check the Marketplace compatibility information for your exact IDE.
+1. Check your IDE build in **Help → About**. This version declares compatibility with platform builds 243 through 252.* for 0.23.1 and 243 through 263.* for 0.24.0. Check the Marketplace compatibility information for your exact IDE.
 2. Install Git and Node.js 20.12 or later. Make both available to the IDE before starting it.
 3. Open a trusted local Flutter project at the folder containing pubspec.yaml. Save your ARB files. Git comparisons require a committed baseline.
 4. Open **View → Tool Windows → ARB Review** and choose **Scan Changes**. Select a finding to inspect the source and translation.
